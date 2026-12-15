@@ -47,3 +47,16 @@ figure {
 .brand-title {
   animation: fadeInSlide 1s ease-out;
 }
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+}

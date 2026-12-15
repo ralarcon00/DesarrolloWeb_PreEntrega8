@@ -82,6 +82,18 @@ figure figcaption {
   animation: fadeInSlide 1s ease-out;
 }
 
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .main-content {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+}
 .site-header {
   background-color: rgba(15, 23, 42, 0.95);
   padding: 1rem 2rem;
@@ -364,6 +376,19 @@ footer a:active {
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+}
+
+@media (min-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .main-content {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */
