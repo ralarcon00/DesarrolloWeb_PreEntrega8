@@ -1,0 +1,36 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("../img/wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: $font-main;
+  color: $color-text-main;
+  line-height: 1.6;
+}
+figure {
+  text-align: center;
+  margin: 1.5rem 0;
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: $radius-md;
+    transition: transform 0.4s ease;
+    &:hover {
+      transform: scale(1.02);
+    }
+  }
+  figcaption {
+    font-size: 0.85rem;
+    color: $color-text-caption;
+    margin-top: 0.5rem;
+    font-style: italic;
+  }
+}
