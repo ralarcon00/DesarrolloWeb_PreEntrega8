@@ -10,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     <!-- Bootstrap 5 CSS vía CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <!-- Hoja de estilos externa propia -->
     <link rel="stylesheet" href="../styles/styles.css">
 </head>
@@ -37,6 +38,7 @@
     <main class="main-content">
         <h1>Sobre Mí</h1>
         <section class="card-section">
+            <div class="service-card" data-aos="fade-up">
             <article>
                 <h2>¿Quién soy?</h2>
                 <p>Tengo 26 años. Soy originario de la Ciudad de México y actualmente resido en San Juan.</p>
@@ -46,12 +48,15 @@
                     <figcaption>Figura 1. Autorretrato de Rodrigo Alarcón Corona</figcaption>
                 </figure>
             </article>
+            </div>
         </section>
         <section class="card-section">
+            <div class="service-card" data-aos="fade-up">
             <article>
                 <h2>Estatus de mis estudios</h2>
                 <p>Actualmente curso la Carrera de Desarrollo Full Stack en Coderhouse y la Licenciatura en Desarrollo de Software en Universidad Insurgentes, ambas bajo modalidad online.</p>
             </article>
+            </div>
         </section>
     </main>
     <footer class="site-footer">
@@ -75,5 +80,12 @@
     </footer>
     <!-- Bootstrap 5 JS Bundle vía CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true,
+    duration: 800
+  });
+</script>
 </body>
 </html>

@@ -85,3 +85,18 @@
   gap: 0.5rem;
   color: $color-text-muted;
 }
+%card-base {
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card {
+  @extend %card-base;
+  background-color: #1e293b;
+  border-left: 4px solid #38bdf8;
+}
+.card-section {
+  @extend %card-base;
+  @include flex-center(column, 1.2rem);
+}

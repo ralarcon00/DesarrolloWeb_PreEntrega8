@@ -7,3 +7,11 @@
   display: flex;
   flex-direction: column;
 }
+
+@mixin flex-center($direction: row, $gap: 1rem) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
